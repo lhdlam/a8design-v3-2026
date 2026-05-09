@@ -508,7 +508,7 @@ export const generateVideo = async (
 
   let operation;
   const videoParams: any = {
-    model: 'veo-3.1-fast-generate-001',
+    model: 'veo-3.1-fast-generate-preview',
     prompt: prompt,
     config: {
       numberOfVideos: 1,
